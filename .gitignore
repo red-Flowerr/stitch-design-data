@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
+
+# Generated Stitch artifacts can be large and should be curated before commit.
+outputs/
+generated_dataset/
+stitch_raw*.jsonl
+stitch_results*.jsonl
+stitch_training_records*.jsonl
