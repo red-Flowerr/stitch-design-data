@@ -1,39 +1,43 @@
-# Data Curation
+# Using The Stitch Artifact Library
 
-Stitch output should be curated before training. The useful dataset is not just `prompt -> HTML`; it is a bundle of prompt intent, visual reference, extracted style tokens, and quality metadata.
+This skill packages already-generated Stitch artifacts as a design reference library. It is not a Stitch API wrapper.
 
-## Keep
+## What Is Included
 
-- Successful raw rows with non-empty `html_content`, `html_url`, `image_url`, `project_id`, and `screen_id`.
-- Compact `design_brief` rows extracted from HTML that include palette, typography, layout, CSS effects, and screenshot URL.
-- Prompt metadata such as `leaf_category`, `source`, and scenario classification.
-- A small visual preview set for manual calibration.
-- Rejected rows if they are needed for classifier, reward, or preference training.
+- Successful Stitch design briefs extracted from previous runs.
+- Original prompt text where available.
+- Source set and artifact kind metadata.
+- Screenshot URLs from Stitch outputs.
+- A small local preview set under `assets/visual_previews/`.
 
-## Delete Or Downrank
+The main library is `references/artifacts/stitch_artifact_library.jsonl`.
 
-- API rows with `error`, empty HTML, missing screenshot URL, or service quota failures.
-- HTML that renders blank, uses generic placeholder content, or does not match the prompt.
-- Design briefs that only echo the prompt without concrete style, layout, or token information.
-- Scratch tests and duplicate retries after their successful replacement is confirmed.
+## How To Use Records
 
-## Training Views
+Use each record as a compact design precedent:
 
-Use multiple derived views from the same Stitch artifact:
+- Palette: choose 2-4 transferable colors and semantic roles.
+- Typography: copy font mood and hierarchy, not necessarily exact font files.
+- Layout: translate the described structure into the current app's framework.
+- Components: reuse ideas such as glass HUD panels, minimaps, hotbars, CTA treatments, or parallax sections.
+- Effects: apply one or two effects that match the requested experience; avoid piling on every Stitch detail.
 
-- `prompt -> design_brief`: teaches visual planning and style-token extraction.
-- `prompt + design_brief -> implementation`: teaches how to transfer a design reference into code.
-- `good_design vs bad_design`: trains a design critic or DPO preference model.
-- `prompt + screenshot_url + critique -> revised_design_brief`: teaches multimodal review when screenshots are available.
+## Good Use
 
-## Suggested Quality Scores
+For a user asking for a neon racing UI:
 
-Score each candidate on a 1-5 scale:
+1. Search `racing hud neon minimap speedometer`.
+2. Pull 2-3 records from `racing_2d`.
+3. Extract shared design tokens: dark canvas, cyan/orange accents, angled glass panels, high-contrast speed readout, compact lap/minimap HUD.
+4. Implement those tokens in the target codebase.
 
-- Prompt fit: does the visual concept match the user request?
-- Hierarchy: is there clear reading order and emphasis?
-- Layout: is spacing coherent and responsive-looking?
-- Visual polish: typography, palette, depth, component detail, and motion affordances.
-- Transferability: can another model reproduce the design from the brief?
+## Bad Use
 
-Only treat rows with consistently high scores as positive demonstrations. Medium rows are still useful as comparison or repair data.
+- Calling Stitch again.
+- Pasting a full Stitch brief into the prompt without compression.
+- Adding unrelated UI screens just because a Stitch reference mentions them.
+- Treating the reference HTML or screenshot as a required design spec.
+
+## Training Use
+
+For model training, these artifacts can provide `prompt -> design planning` demonstrations or preference references. Confirm service terms and internal policy before using generated Stitch outputs for model training or distillation.

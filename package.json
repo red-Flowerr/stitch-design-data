@@ -1,8 +1,0 @@
-{
-  "name": "stitch-design-data-skill",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "@google/stitch-sdk": "^0.1.0"
-  }
-}

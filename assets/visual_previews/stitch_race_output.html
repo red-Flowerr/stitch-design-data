@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NEON SHORE - RACE RESULTS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scanline-overlay {
+            background: linear-gradient(rgba(161, 250, 255, 0.1) 50%, rgba(0, 0, 0, 0) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+        }
+        .frozen-glass {
+            backdrop-filter: blur(12px);
+            background: rgba(33, 33, 73, 0.6);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary": "#400040",
+                      "primary-fixed-dim": "#00e5ee",
+                      "tertiary-dim": "#ea8400",
+                      "inverse-on-surface": "#525272",
+                      "on-tertiary-fixed": "#281200",
+                      "on-primary": "#006165",
+                      "inverse-surface": "#fcf8ff",
+                      "surface-container-lowest": "#000000",
+                      "tertiary-container": "#fd9000",
+                      "on-secondary-fixed": "#620061",
+                      "surface-container-low": "#10102f",
+                      "secondary-dim": "#ff51fa",
+                      "on-surface": "#e5e3ff",
+                      "surface": "#0b0b27",
+                      "on-primary-fixed": "#004346",
+                      "tertiary": "#ffa44c",
+                      "secondary-fixed": "#ffbdf3",
+                      "surface-container-high": "#1b1b40",
+                      "on-tertiary-container": "#462400",
+                      "surface-container-highest": "#212149",
+                      "error-dim": "#d7383b",
+                      "error": "#ff716c",
+                      "on-primary-fixed-variant": "#006266",
+                      "on-secondary-container": "#fff5f9",
+                      "background": "#0b0b27",
+                      "surface-variant": "#212149",
+                      "tertiary-fixed-dim": "#f18900",
+                      "on-tertiary": "#552d00",
+                      "inverse-primary": "#006a6e",
+                      "surface-tint": "#a1faff",
+                      "on-secondary-fixed-variant": "#920091",
+                      "surface-dim": "#0b0b27",
+                      "on-surface-variant": "#a9a8cc",
+                      "error-container": "#9f0519",
+                      "secondary": "#ff51fa",
+                      "tertiary-fixed": "#ff9727",
+                      "on-error-container": "#ffa8a3",
+                      "outline": "#737294",
+                      "surface-container": "#151638",
+                      "primary-fixed": "#00f4fe",
+                      "secondary-container": "#a900a9",
+                      "secondary-fixed-dim": "#ffa6f3",
+                      "primary": "#a1faff",
+                      "outline-variant": "#454564",
+                      "primary-container": "#00f4fe",
+                      "on-tertiary-fixed-variant": "#592f00",
+                      "primary-dim": "#00e5ee",
+                      "on-primary-container": "#00575b",
+                      "on-error": "#490006",
+                      "surface-bright": "#272753",
+                      "on-background": "#e5e3ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0px",
+                      "lg": "0px",
+                      "xl": "0px",
+                      "full": "0px"
+              },
+              "fontFamily": {
+                      "headline": ["Space Grotesk"],
+                      "body": ["Space Grotesk"],
+                      "label": ["Space Grotesk"]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-hidden">
+<!-- Background Layer -->
+<div class="fixed inset-0 z-0">
+<img class="w-full h-full object-cover blur-sm brightness-50" data-alt="cinematic night scene of a retro futuristic coastal race track with neon pink palm trees and glowing teal ocean reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLeVyiF42ksxvj8RlDaYznus_M6NFpUYZfGU8JpKUUIZlZgn59JfzGawcfBUdelA7c2gVVkG8bqJ0l40_Ml89DYNvOPkPb9lm4x12wL8wxia_RMnKNFo767tHJ-7f9LCJ5NoCLU_wVTEyRaaPZzQX2aQvnl66Pk1yKR73i0bExX1c4UPnWCitllZoV6pX4DCVD_pjfmpzs01jenAZVmvzRczWrdnZNygg-cVa2gftSeiOF6GsqLy4SCWKQcFSIZXIShJMJdFAhZa4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+<div class="absolute inset-0 scanline-overlay opacity-30"></div>
+</div>
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#0b0b27] border-b-4 border-cyan-400">
+<div class="flex items-center gap-4">
+<span class="text-2xl font-black italic tracking-tighter text-cyan-400">NEON SHORE</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] uppercase tracking-[0.1em] font-bold">
+<span class="text-slate-500 hover:bg-cyan-900/50 hover:translate-x-0.5 hover:translate-y-0.5 px-3 py-1 cursor-pointer transition-transform">GARAGE</span>
+<span class="text-cyan-300 border-b-4 border-cyan-300 px-3 py-1 cursor-pointer">RACE</span>
+<span class="text-slate-500 hover:bg-cyan-900/50 hover:translate-x-0.5 hover:translate-y-0.5 px-3 py-1 cursor-pointer transition-transform">MARKET</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-cyan-400 cursor-pointer hover:bg-cyan-900/50 p-2">leaderboard</span>
+<span class="material-symbols-outlined text-cyan-400 cursor-pointer hover:bg-cyan-900/50 p-2">settings</span>
+<div class="w-10 h-10 bg-pink-500 border-2 border-cyan-400 flex items-center justify-center">
+<img alt="Driver Avatar" class="w-full h-full object-cover" data-alt="close-up portrait of a futuristic driver in a neon helmet with glowing visor reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0wvHR7xZVS5uPTKoDXZVD0RA1G8_aHhyuQYQdRPBntV1gJccT4F7CfPViD5BBSd5I13PiIf2jBnHWgk0ApdxthdgmTli94F6RWxiE9zxVDlxFfbiEmZi7QgfOI4wZdaoxFTrpqY6G1OzMnkZ_zb0P8v-KF3gLLfi25T6CAZNQcUobCdeMVQhk-hJh7MsDOq_FGJVw2XJycIL7LWoh9zGNLtBcApXCnhcXq6JHNSFp5ViaZygu62HIgi65H2upsCknN9FZ5ruEFM8"/>
+</div>
+</div>
+</header>
+<!-- Side Navigation Anchor -->
+<nav class="fixed left-0 top-0 h-full w-20 md:w-64 flex flex-col z-40 bg-[#10102f] border-r-4 border-pink-500 pt-24 hidden md:flex">
+<div class="px-6 mb-8">
+<h2 class="text-xl font-bold text-cyan-400 font-headline">ACE_RACER</h2>
+<p class="text-pink-500 font-black tracking-widest text-sm">RANK: ELITE</p>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-4 px-6 py-4 text-cyan-400/60 hover:bg-pink-500 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined">directions_car</span>
+<span class="font-black tracking-widest">GARAGE</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 bg-cyan-400 text-[#0b0b27] font-black scale-105 shadow-[4px_4px_0px_#ff51fa] cursor-pointer">
+<span class="material-symbols-outlined" data-weight="fill">sports_score</span>
+<span class="font-black tracking-widest">RACE</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-cyan-400/60 hover:bg-pink-500 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-black tracking-widest">MARKET</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-cyan-400/60 hover:bg-pink-500 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined">group</span>
+<span class="font-black tracking-widest">SOCIAL</span>
+</div>
+<div class="flex items-center gap-4 px-6 py-4 text-cyan-400/60 hover:bg-pink-500 hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined">history</span>
+<span class="font-black tracking-widest">HISTORY</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 md:pl-72 md:pt-24 pb-12">
+<!-- Finish Banner -->
+<div class="relative mb-12 animate-bounce-slow">
+<div class="bg-primary px-12 py-4 border-8 border-on-primary-container relative z-10">
+<h1 class="text-6xl md:text-8xl font-black italic tracking-tighter text-on-primary-container leading-none">FINISH</h1>
+</div>
+<div class="absolute inset-0 bg-secondary translate-x-4 translate-y-4 -z-10"></div>
+</div>
+<!-- Results Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 w-full max-w-5xl">
+<!-- Final Position Card -->
+<div class="md:col-span-8 bg-surface-container-lowest p-8 border-4 border-primary relative group">
+<div class="absolute top-0 right-0 w-8 h-8 bg-tertiary"></div>
+<p class="text-on-surface-variant font-black tracking-widest mb-2">RACE STANDING</p>
+<div class="flex flex-col md:flex-row items-baseline gap-4">
+<span class="text-5xl md:text-7xl font-black text-primary">GOLD</span>
+<span class="text-3xl md:text-5xl font-black text-on-surface">1st PLACE</span>
+</div>
+<!-- Mini Gauge -->
+<div class="mt-8 h-4 w-full bg-surface-container-highest">
+<div class="h-full w-[100%] bg-gradient-to-r from-tertiary to-tertiary-container relative">
+<div class="absolute inset-0 scanline-overlay opacity-50"></div>
+</div>
+</div>
+</div>
+<!-- Total Time Card -->
+<div class="md:col-span-4 bg-surface-bright frozen-glass p-8 border-4 border-outline relative">
+<p class="text-primary font-black tracking-widest mb-2">TOTAL TIME</p>
+<div class="text-4xl md:text-5xl font-black text-on-surface tracking-tighter">01:42.55</div>
+<div class="mt-4 flex items-center gap-2 text-secondary font-bold">
+<span class="material-symbols-outlined">timer</span>
+<span>NEW TRACK RECORD!</span>
+</div>
+</div>
+<!-- Bonus Points Card -->
+<div class="md:col-span-6 bg-surface-container-high p-8 border-4 border-secondary-container relative">
+<div class="absolute top-0 right-0 w-8 h-8 bg-primary"></div>
+<p class="text-on-surface-variant font-black tracking-widest mb-4">BONUS REWARDS</p>
+<ul class="space-y-4">
+<li class="flex justify-between items-center text-xl font-bold bg-surface-container-lowest px-4 py-3">
+<span class="text-on-surface">DRIFT KING</span>
+<span class="text-secondary">+5000</span>
+</li>
+<li class="flex justify-between items-center text-xl font-bold bg-surface-container-lowest px-4 py-3">
+<span class="text-on-surface">CLEAN RACER</span>
+<span class="text-secondary">+1200</span>
+</li>
+</ul>
+</div>
+<!-- Total Points / XP -->
+<div class="md:col-span-6 bg-surface-container-lowest p-8 border-4 border-on-surface relative overflow-hidden">
+<div class="absolute top-0 right-0 w-8 h-8 bg-secondary"></div>
+<p class="text-on-surface-variant font-black tracking-widest mb-2">TOTAL CREDITS</p>
+<div class="text-6xl font-black text-primary tracking-tight">6,200 <span class="text-2xl">CR</span></div>
+<div class="mt-6">
+<div class="flex justify-between text-xs font-black mb-1">
+<span>XP PROGRESS</span>
+<span>LVL 42</span>
+</div>
+<div class="h-2 w-full bg-surface-container-highest flex gap-1">
+<div class="h-full w-4 bg-tertiary"></div>
+<div class="h-full w-4 bg-tertiary"></div>
+<div class="h-full w-4 bg-tertiary"></div>
+<div class="h-full w-4 bg-tertiary"></div>
+<div class="h-full w-4 bg-tertiary opacity-20"></div>
+<div class="h-full w-4 bg-tertiary opacity-20"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col md:flex-row gap-8 mt-16 w-full max-w-2xl">
+<!-- Retry Button -->
+<button class="flex-1 group relative">
+<div class="absolute inset-0 bg-secondary translate-x-2 translate-y-2 group-active:translate-x-1 group-active:translate-y-1 transition-transform"></div>
+<div class="relative bg-on-secondary px-8 py-4 border-4 border-secondary flex items-center justify-center gap-4 transition-transform group-active:translate-x-1 group-active:translate-y-1">
+<span class="material-symbols-outlined text-secondary">replay</span>
+<span class="text-2xl font-black text-secondary tracking-widest">RETRY</span>
+</div>
+</button>
+<!-- Continue Button -->
+<button class="flex-1 group relative">
+<div class="absolute inset-0 bg-primary translate-x-2 translate-y-2 group-active:translate-x-1 group-active:translate-y-1 transition-transform"></div>
+<div class="relative bg-on-primary px-8 py-4 border-4 border-primary flex items-center justify-center gap-4 transition-transform group-active:translate-x-1 group-active:translate-y-1">
+<span class="text-2xl font-black text-primary tracking-widest">CONTINUE</span>
+<span class="material-symbols-outlined text-primary">fast_forward</span>
+</div>
+</button>
+</div>
+</main>
+<!-- Mobile HUD Bottom Bar -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-low border-t-4 border-primary z-50 flex justify-around items-center py-3">
+<div class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined" data-weight="fill">sports_score</span>
+<span class="text-[10px] font-black">RACE</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant">
+<span class="material-symbols-outlined">directions_car</span>
+<span class="text-[10px] font-black">GARAGE</span>
+</div>
+<div class="flex flex-col items-center text-on-surface-variant">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[10px] font-black">SHOP</span>
+</div>
+</footer>
+</body></html>
